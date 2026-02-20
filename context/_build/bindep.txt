@@ -1,0 +1,6 @@
+openssh-clients compile
+sshpass compile
+tar compile
+unzip compile
+python3-devel compile
+gcc compile
